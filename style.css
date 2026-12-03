@@ -26,7 +26,7 @@ body {
             rgba(12, 35, 65, 0.20),
             rgba(12, 35, 65, 0.40)
         ),
-        url("https://i.ibb.co.com/qY4ZxfTW/fc7a5db17d5cff270f929c71a112cd1d.jpg");
+        url("https://cdn.phototourl.com/anon/2026-12-03-71d159f6-7943-448f-a59d-d93f52a92071.jpg");
 
     background-size: cover;
     background-position: center;
@@ -365,7 +365,7 @@ body {
             rgba(30, 70, 110, 0.15),
             rgba(30, 70, 110, 0.35)
         ),
-        url("https://i.ibb.co.com/qY4ZxfTW/fc7a5db17d5cff270f929c71a112cd1d.jpg");
+        url("https://cdn.phototourl.com/anon/2026-12-03-71d159f6-7943-448f-a59d-d93f52a92071.jpg");
 
     color: var(--text-color);
 }
@@ -382,7 +382,7 @@ body[data-theme="night"] {
             rgba(3, 8, 25, 0.65),
             rgba(3, 8, 25, 0.80)
         ),
-        url("https://i.ibb.co.com/qY4ZxfTW/fc7a5db17d5cff270f929c71a112cd1d.jpg");
+        url("https://cdn.phototourl.com/anon/2026-12-03-71d159f6-7943-448f-a59d-d93f52a92071.jpg");
 }
 
 /* APPLY THEME TO GLASS */
