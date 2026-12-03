@@ -1,0 +1,454 @@
+
+/* =================================
+   MOUNTAIN LIQUID GLASS PORTFOLIO
+================================= */
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #ffffff;
+    line-height: 1.7;
+    padding: 20px;
+
+    /* MOUNTAIN BACKGROUND */
+    background:
+        linear-gradient(
+            rgba(12, 35, 65, 0.20),
+            rgba(12, 35, 65, 0.40)
+        ),
+        url("https://i.ibb.co.com/qY4ZxfTW/fc7a5db17d5cff270f929c71a112cd1d.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+}
+
+/* HEADER */
+header {
+    max-width: 1050px;
+    margin: 20px auto;
+    padding: 25px;
+
+    background: rgba(255, 255, 255, 0.20);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+
+    border: 1px solid rgba(255,255,255,0.45);
+    border-radius: 24px;
+
+    box-shadow:
+        0 8px 32px rgba(0,0,0,0.12),
+        inset 0 1px 1px rgba(255,255,255,0.5);
+}
+
+/* LOGO */
+header img {
+    max-width: 120px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+/* NAVIGATION */
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #bceaff;
+}
+
+/* MAIN */
+main {
+    max-width: 1050px;
+    margin: 35px auto;
+}
+
+/* HERO TITLE */
+h1 {
+    font-size: clamp(36px, 6vw, 58px);
+    line-height: 1.2;
+    margin-bottom: 15px;
+
+    text-shadow: 0 3px 15px rgba(0,0,0,0.25);
+}
+
+h1 + p {
+    font-size: 20px;
+    color: #f0f8ff;
+    margin-bottom: 35px;
+}
+
+/* GLASS PANELS */
+section {
+    padding: 30px;
+    margin-bottom: 25px;
+
+    background: rgba(255,255,255,0.22);
+
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+
+    border: 1px solid rgba(255,255,255,0.45);
+    border-radius: 25px;
+
+    box-shadow:
+        0 8px 32px rgba(0,0,0,0.12),
+        inset 0 1px 1px rgba(255,255,255,0.4);
+
+    transition: 0.3s ease;
+}
+
+/* GLASS HOVER */
+section:hover {
+    background: rgba(255,255,255,0.30);
+    transform: translateY(-3px);
+}
+
+/* HEADINGS */
+h2 {
+    color: #ffffff;
+    font-size: 28px;
+    margin-bottom: 20px;
+
+    text-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+h3 {
+    color: #e0f3ff;
+    font-size: 21px;
+    margin: 20px 0 10px;
+}
+
+/* PARAGRAPH */
+p {
+    color: #f5faff;
+}
+
+/* LIST */
+ul {
+    padding-left: 25px;
+}
+
+li {
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+/* LINKS */
+a {
+    color: #d1efff;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #ffffff;
+}
+
+/* FOOTER */
+footer {
+    max-width: 1050px;
+    margin: 25px auto;
+    padding: 20px;
+    text-align: center;
+
+    background: rgba(255,255,255,0.18);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 20px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+        background-attachment: scroll;
+        background-position: center;
+    }
+
+    header {
+        padding: 20px;
+        margin: 10px auto;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    main {
+        margin-top: 25px;
+    }
+
+    section {
+        padding: 22px;
+        border-radius: 20px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    h3 {
+        font-size: 19px;
+    }
+}
+
+/* ===========================
+   LIQUID GLASS ANIMATIONS
+=========================== */
+
+/* HERO FADE IN */
+h1 {
+    animation: fadeIn 1.2s ease both;
+}
+
+h1 + p {
+    animation: fadeIn 1.5s ease both;
+}
+
+/* GLASS CARD SLIDE UP */
+section {
+    animation: slideUp 0.9s ease both;
+}
+
+/* HEADER APPEAR */
+header {
+    animation: fadeIn 1s ease both;
+}
+
+/* FLOATING EFFECT */
+header img {
+    animation: floating 4s ease-in-out infinite;
+}
+
+/* GLASS SHIMMER */
+section {
+    position: relative;
+    overflow: hidden;
+}
+
+section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 60%;
+    height: 100%;
+
+    background: linear-gradient(
+        110deg,
+        transparent,
+        rgba(255,255,255,0.25),
+        transparent
+    );
+
+    transform: skewX(-20deg);
+    pointer-events: none;
+}
+
+section:hover::before {
+    animation: shimmer 1.2s ease;
+}
+
+/* HOVER EFFECT */
+section:hover {
+    transform: translateY(-6px) scale(1.01);
+    transition: 0.4s ease;
+}
+
+/* NAVIGATION HOVER */
+nav a {
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    text-shadow: 0 0 12px #ffffff;
+}
+
+/* ANIMATION KEYFRAMES */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+@keyframes shimmer {
+    from {
+        left: -120%;
+    }
+
+    to {
+        left: 150%;
+    }
+}
+
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* =========================
+   DAY & NIGHT MODE
+========================= */
+
+/* DAY MODE */
+body {
+    --text-color: #ffffff;
+    --heading-color: #ffffff;
+    --glass-bg: rgba(255, 255, 255, 0.22);
+    --glass-border: rgba(255, 255, 255, 0.45);
+
+    background-image:
+        linear-gradient(
+            rgba(30, 70, 110, 0.15),
+            rgba(30, 70, 110, 0.35)
+        ),
+        url("https://i.ibb.co.com/qY4ZxfTW/fc7a5db17d5cff270f929c71a112cd1d.jpg");
+
+    color: var(--text-color);
+}
+
+/* NIGHT MODE */
+body[data-theme="night"] {
+    --text-color: #e1eaff;
+    --heading-color: #ffffff;
+    --glass-bg: rgba(12, 20, 40, 0.55);
+    --glass-border: rgba(180, 205, 255, 0.20);
+
+    background-image:
+        linear-gradient(
+            rgba(3, 8, 25, 0.65),
+            rgba(3, 8, 25, 0.80)
+        ),
+        url("https://i.ibb.co.com/qY4ZxfTW/fc7a5db17d5cff270f929c71a112cd1d.jpg");
+}
+
+/* APPLY THEME TO GLASS */
+section,
+header,
+footer {
+    background: var(--glass-bg);
+    border-color: var(--glass-border);
+    color: var(--text-color);
+}
+
+/* TEXT COLORS */
+h1, h2, h3, p, li {
+    color: var(--text-color);
+}
+
+nav a {
+    color: var(--text-color);
+}
+
+/* SWITCH BUTTON */
+.theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: 20px;
+    padding: 12px 20px;
+
+    color: #24446a;
+    background: rgba(255,255,255,0.65);
+
+    border: 1px solid rgba(255,255,255,0.7);
+    border-radius: 50px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.theme-toggle:hover {
+    transform: scale(1.05);
+    background: white;
+}
+
+/* BUTTON NIGHT MODE */
+body[data-theme="night"] .theme-toggle {
+    color: white;
+    background: rgba(35, 48, 75, 0.85);
+    border-color: rgba(180,205,255,0.3);
+}
+
+body[data-theme="night"] .theme-toggle:hover {
+    background: rgba(65, 85, 125, 0.9);
+}
+
+/* SMOOTH TRANSITION */
+body,
+header,
+section,
+footer,
+.theme-toggle {
+    transition:
+        background 0.5s ease,
+        color 0.5s ease,
+        border-color 0.5s ease;
+}
